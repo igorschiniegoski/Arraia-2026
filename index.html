@@ -15,6 +15,10 @@
     <!-- Container for dynamic bandeirinhas -->
     <div id="bandeirinhas-container"></div>
     
+    <!-- Efeitos de Fundo: Estrelas e Balões -->
+    <div id="stars"></div>
+    <div id="baloes-container"></div>
+    
     <div class="decor-fixed fogueira-fixed">🔥</div>
     <div class="decor-fixed milho-fixed">🌽</div>
 
@@ -22,6 +26,15 @@
         <div class="hero-content">
             <h1 class="title">Arraiá <span class="year">2026</span></h1>
             <p class="subtitle">A festança mais arretada do ano!</p>
+            
+            <!-- Contador Regressivo -->
+            <div id="countdown" class="countdown-container">
+                <div class="time-box"><span id="days">00</span><small>Dias</small></div>
+                <div class="time-box"><span id="hours">00</span><small>Horas</small></div>
+                <div class="time-box"><span id="minutes">00</span><small>Min</small></div>
+                <div class="time-box"><span id="seconds">00</span><small>Seg</small></div>
+            </div>
+
             <div class="event-details-highlight">
                 <div class="detail-item">
                     <span class="icon">📅</span>
@@ -41,19 +54,19 @@
         <section id="tickets" class="section tickets-section">
             <h2 class="section-title">Garanta sua entrada</h2>
         <div class="pricing-table">
-                <div class="price-card">
+                <div class="price-card ticket-shape">
                     <h3>Geral</h3>
                     <p class="desc">Acesso à festa<br><strong style="color: var(--secondary-color);">Refrigerante incluso!</strong></p>
                     <div class="price">R$ 75<span>,00</span></div>
                     <p class="person">por pessoa</p>
                 </div>
-                <div class="price-card highlight">
+                <div class="price-card highlight ticket-shape">
                     <h3>Crianças (7 a 10 anos)</h3>
                     <p class="desc">Para os pequenos se divertirem</p>
                     <div class="price">R$ 40<span>,00</span></div>
                     <p class="person">por criança</p>
                 </div>
-                <div class="price-card free">
+                <div class="price-card free ticket-shape">
                     <h3>Crianças (até 6 anos)</h3>
                     <p class="desc">Entrada livre!</p>
                     <div class="price">Grátis</div>
